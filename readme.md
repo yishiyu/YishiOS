@@ -1,3 +1,5 @@
+
+
 # YishiOS
 
 ## 1. 总体目标
@@ -31,7 +33,7 @@
 
 撒花完结
 
-除去两个 bochs 的设置文件(bochsrc bochsrc_debug),一共约 8000 行
+除去两个 bochs 的设置文件(bochsrc、bochsrc_debug),一共约 8000 行
 
 ![code](pic/code.png)
 
